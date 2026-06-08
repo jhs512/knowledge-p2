@@ -29,6 +29,7 @@ One row per node, grouped by type. Keep `id`, `title`, and `summary` in sync wit
 
 | id | title | namespace | visibility | summary |
 |---|---|---|---|---|
+| playbook-personal-winbash-paths | Windows + git bash에서 경로/리다이렉션 깨짐 방지 | personal | public | Windows git bash에서 백슬래시 경로와 2>nul이 깨지는 원인과 회피 절차. |
 
 ## task
 
