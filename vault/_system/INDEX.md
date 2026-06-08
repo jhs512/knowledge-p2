@@ -1,0 +1,86 @@
+# Master Node Index
+
+The entry point for agents. **Every new, renamed, or deleted node must update this file.**
+One row per node, grouped by type. Keep `id`, `title`, and `summary` in sync with the node.
+
+## pillar
+
+| id | title | namespace | visibility | summary |
+|---|---|---|---|---|
+| pillar-personal-foundation | Personal Foundation | personal | public | Root pillar for the personal namespace. |
+
+## decision
+
+| id | title | namespace | visibility | summary |
+|---|---|---|---|---|
+| decision-personal-first | Adopt the Infinite Brain vault | personal | public | Run this directory as a typed-node / typed-edge vault. |
+
+## concept
+
+| id | title | namespace | visibility | summary |
+|---|---|---|---|---|
+
+## question
+
+| id | title | namespace | visibility | summary |
+|---|---|---|---|---|
+
+## playbook
+
+| id | title | namespace | visibility | summary |
+|---|---|---|---|---|
+
+## task
+
+| id | title | namespace | visibility | summary |
+|---|---|---|---|---|
+
+## event
+
+| id | title | namespace | visibility | summary |
+|---|---|---|---|---|
+
+## pattern
+
+| id | title | namespace | visibility | summary |
+|---|---|---|---|---|
+
+## hypothesis
+
+| id | title | namespace | visibility | summary |
+|---|---|---|---|---|
+
+## fact
+
+| id | title | namespace | visibility | summary |
+|---|---|---|---|---|
+
+## source
+
+| id | title | namespace | visibility | summary |
+|---|---|---|---|---|
+
+## bookmark
+
+| id | title | namespace | visibility | summary |
+|---|---|---|---|---|
+
+## note
+
+| id | title | namespace | visibility | summary |
+|---|---|---|---|---|
+
+## contact
+
+| id | title | namespace | visibility | summary |
+|---|---|---|---|---|
+
+## reference
+
+| id | title | namespace | visibility | summary |
+|---|---|---|---|---|
+
+## custom
+
+| id | local_type | title | namespace | visibility | summary |
+|---|---|---|---|---|---|
